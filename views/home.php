@@ -47,6 +47,7 @@ error_reporting(E_ALL);
             <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 tracking-tight mb-6">
                 Satu Link untuk <br>
                 <span class="gradient-text">Semua Kontenmu</span>
+                <span style="display: none;">Created by Xnuvers007</span>
             </h1>
             <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-500">
                 Gabungkan semua tautan sosial media, musik, video, dan portofolio Anda dalam satu halaman yang indah dan mudah dibagikan.
