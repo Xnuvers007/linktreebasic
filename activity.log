@@ -1,0 +1,88 @@
+[2026-01-02 07:58:19] Listed Files in Directory: ./
+[2026-01-02 08:03:55] Read File: .//robots.txt
+[2026-01-02 08:04:17] Saved File: .//robots.txt
+[2026-01-02 08:08:29] Listed Files in Directory: .//dashboard
+[2026-01-02 08:08:33] Read File: .//dashboard/index.php
+[2026-01-02 08:08:38] Saved File: .//dashboard/index.php
+[2026-01-02 08:12:40] Saved File: .//dashboard/index.php
+[2026-01-02 08:30:45] Saved File: .//dashboard/index.php
+[2026-01-02 08:38:16] Saved File: .//dashboard/index.php
+[2026-01-02 08:54:31] Listed Files in Directory: ./
+[2026-01-02 08:55:43] Listed Files in Directory: ./
+[2026-01-02 08:55:53] Failed to Upload File: .//
+[2026-01-02 08:55:53] Upload Summary: 0 Success, 1 Failed in ./
+[2026-01-02 08:55:56] Listed Files in Directory: ./
+[2026-01-02 08:56:18] Uploaded File: .//browserconfig.xml
+[2026-01-02 08:56:18] Upload Summary: 1 Success, 0 Failed in ./
+[2026-01-02 08:56:20] Listed Files in Directory: ./
+[2026-01-02 08:57:53] Listed Files in Directory: ./
+[2026-01-02 08:57:58] Read File: .//shell.php
+[2026-01-02 08:58:13] Saved File: .//shell.php
+[2026-01-02 08:58:43] Listed Files in Directory: ./
+[2026-01-02 08:59:26] Uploaded File: .//favicon.ico
+[2026-01-02 08:59:26] Uploaded File: .//manifest.json
+[2026-01-02 08:59:26] Uploaded File: .//offline.html
+[2026-01-02 08:59:26] Uploaded File: .//sw.js
+[2026-01-02 08:59:26] Upload Summary: 4 Success, 0 Failed in ./
+[2026-01-02 08:59:28] Listed Files in Directory: ./
+[2026-01-02 09:12:11] Listed Files in Directory: ./
+[2026-01-02 09:18:05] Listed Files in Directory: ./
+[2026-01-02 09:18:09] Listed Files in Directory: .//includes
+[2026-01-02 09:18:26] Uploaded File: .//includes/logo.png
+[2026-01-02 09:18:26] Uploaded File: .//includes/pwa-head.php
+[2026-01-02 09:18:26] Uploaded File: .//includes/.htaccess
+[2026-01-02 09:18:26] Uploaded File: .//includes/convert-ico.py
+[2026-01-02 09:18:26] Upload Summary: 4 Success, 0 Failed in .//includes
+[2026-01-02 09:18:28] Listed Files in Directory: .//includes
+[2026-01-02 09:18:52] Listed Files in Directory: .//includes
+[2026-01-02 09:22:39] Deleted File: .//includes/.htaccess
+[2026-01-02 09:22:43] Listed Files in Directory: .//includes
+[2026-01-02 09:28:52] Listed Files in Directory: .//includes
+[2026-01-02 09:28:54] Listed Files in Directory: .//includes
+[2026-01-02 09:29:03] Listed Files in Directory: ./
+[2026-01-02 09:29:04] Listed Files in Directory: .
+[2026-01-02 09:29:22] Listed Files in Directory: ./auth
+[2026-01-02 09:29:24] Read File: ./auth/login.php
+[2026-01-02 09:29:38] Saved File: ./auth/login.php
+[2026-01-02 09:31:09] Listed Files in Directory: ./auth
+[2026-01-02 09:31:10] Read File: ./auth/register.php
+[2026-01-02 09:31:27] Saved File: ./auth/register.php
+[2026-01-02 09:31:39] Listed Files in Directory: .
+[2026-01-02 09:31:42] Listed Files in Directory: ./dashboard
+[2026-01-02 09:31:46] Read File: ./dashboard/index.php
+[2026-01-02 09:31:54] Saved File: ./dashboard/index.php
+[2026-01-02 09:32:14] List Files Attempted: ./profile/index.php - Invalid Directory
+[2026-01-02 09:32:18] List Files Attempted: ./profile - Invalid Directory
+[2026-01-02 09:32:31] Listed Files in Directory: ./public
+[2026-01-02 09:32:40] Read File: ./public/profile.php
+[2026-01-02 09:32:52] Saved File: ./public/profile.php
+[2026-01-02 09:33:10] Listed Files in Directory: ./views
+[2026-01-02 09:33:18] Read File: ./views/home.php
+[2026-01-02 09:33:25] Saved File: ./views/home.php
+[2026-01-02 09:54:52] Listed Files in Directory: .
+[2026-01-02 09:54:55] Listed Files in Directory: ./config
+[2026-01-02 09:55:10] Read File: ./config/database.php
+[2026-01-02 09:55:24] Saved File: ./config/database.php
+[2026-01-02 10:17:39] Listed Files in Directory: ./views
+[2026-01-02 10:17:42] Read File: ./views/home.php
+[2026-01-02 10:18:14] Listed Files in Directory: ./dashboard
+[2026-01-02 10:18:22] Read File: ./dashboard/index.php
+[2026-01-02 10:20:23] Saved File: ./dashboard/index.php
+[2026-01-02 10:22:39] Saved File: ./dashboard/index.php
+[2026-01-02 10:23:52] Saved File: ./dashboard/index.php
+[2026-01-02 10:26:56] Saved File: ./dashboard/index.php
+[2026-01-02 10:27:32] Saved File: ./dashboard/index.php
+[2026-01-02 10:30:31] Listed Files in Directory: ./api
+[2026-01-02 10:30:38] Read File: ./api/index.php
+[2026-01-02 10:30:58] Saved File: ./api/index.php
+[2026-01-02 10:34:08] Read File: ./sw.js
+[2026-01-02 10:34:29] Saved File: ./sw.js
+[2026-01-02 10:39:48] Listed Files in Directory: ./
+[2026-01-02 10:40:08] Listed Files in Directory: .//public
+[2026-01-02 10:40:13] Read File: .//public/profile.php
+[2026-01-02 10:53:00] Saved File: .//public/profile.php
+[2026-01-02 10:54:14] Listed Files in Directory: .//dashboard
+[2026-01-02 10:54:18] Read File: .//dashboard/index.php
+[2026-01-02 10:57:16] Saved File: .//dashboard/index.php
+[2026-01-02 10:57:31] Saved File: .//dashboard/index.php
+[2026-01-02 10:58:07] Saved File: .//dashboard/index.php

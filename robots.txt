@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard/
+Disallow: /auth/
+Disallow: /config/
+Disallow: /api/click/
+
+Sitemap: https://linktree.rf.gd/sitemap.xml
+
+Allow: /public/
+Allow: /api/
+
+Crawl-delay: 1
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
